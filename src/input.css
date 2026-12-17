@@ -1,0 +1,13 @@
+
+@import "tailwindcss";
+
+@theme {
+    --color-primary-green: #004743;
+    --color-secondary-white: #F7F7F7;
+    --color-secondary-black: #000000;
+    --color-color-button: #BDEA7F;
+}
+
+
+
+@import "./enquiry.css";
