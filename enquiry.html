@@ -1,0 +1,103 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Course Enquiry</title>
+    <script type="module" src="/src/main.ts"></script>
+</head>
+
+<body class="bg-secondary-white text-secondary-black">
+
+    
+    <nav class="bg-primary-green text-white px-8 py-5 flex justify-between">
+        <h1 class="text-xl font-bold">ERPNext Academy</h1>
+        <a href="./index.html" class="hover:text-color-button">Home</a>
+    </nav>
+
+    
+    <section class="bg-primary-green text-white text-center py-12 px-4">
+        <h1 class="text-3xl font-bold mb-3">Course Enquiry</h1>
+        <p>Take the next step in your ERPNext learning journey.</p>
+    </section>
+
+    
+    <main class="max-w-3xl mx-auto my-10 bg-white p-8 rounded-xl shadow">
+
+        <form class="space-y-6">
+
+            
+            <div>
+                <h2 class="text-xl font-bold text-primary-green mb-4">Personal Information</h2>
+
+                <div class="grid md:grid-cols-2 gap-4">
+                    <input type="text" placeholder="Full Name" required class="border p-3 rounded w-full">
+                    <input type="email" placeholder="Email Address" required class="border p-3 rounded w-full">
+                    <input type="tel" placeholder="Phone Number" required class="border p-3 rounded w-full">
+                    <input type="text" placeholder="Location" class="border p-3 rounded w-full">
+                </div>
+            </div>
+
+            
+            <div>
+                <h2 class="text-xl font-bold text-primary-green mb-3">Current Status</h2>
+
+                <select name="status" required class="border p-3 rounded w-full">
+                    <option value="" disabled selected>Select your current status</option>
+                    <option value="Working">Working</option>
+                    <option value="Studying">Studying</option>
+                    <option value="Other">Other</option>
+                </select>
+            </div>
+
+            
+            <div>
+                <h2 class="text-xl font-bold text-primary-green mb-3">Qualification </h2>
+                <input type="text" placeholder="Enter your qualification" class="border p-3 rounded w-full">
+            </div>
+
+            
+            <div>
+                <h2 class="text-xl font-bold text-primary-green mb-3">Select Your Course</h2>
+
+                <select name="course" required
+                    class="w-full border border-gray-300 rounded-lg px-4 py-3 bg-white text-gray-700 focus:outline-none focus:border-primary-green">
+                    <option value="" disabled selected>Select a course</option>
+                    <option value="ERPNext Functional Course">ERPNext Functional Course</option>
+                    <option value="ERPNext Development Course">ERPNext Development Course</option>
+                </select>
+            </div>
+            
+            <div>
+                <h2 class="text-xl font-bold text-primary-green mb-3">Preferred Learning Mode</h2>
+
+                    <select name="mode" required class="border p-3 rounded w-full">
+                        <option value="" disabled selected>Select learning mode</option>
+                        <option value="Online">Online</option>
+                        <option value="Offline">Offline</option>
+                        <option value="Flexible">Flexible</option>
+                    </select>
+            </div>
+
+            
+            <div>
+                <h2 class="text-xl font-bold text-primary-green mb-3">Additional Information</h2>
+                <textarea rows="4" placeholder="Tell us about your learning goals..." class="border p-3 rounded w-full"></textarea>
+            </div>
+
+            
+            <button type="submit" class="bg-color-button text-primary-green font-bold px-8 py-3 rounded hover:opacity-80">
+                Submit Enquiry
+            </button>
+
+        </form>
+    </main>
+
+    
+    <footer class="bg-primary-green text-white text-center p-5">
+        <p>© 2026 ERPNext Academy. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
